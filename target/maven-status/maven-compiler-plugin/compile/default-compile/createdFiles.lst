@@ -1,0 +1,11 @@
+com\banco\cotizador\dominio\puertos\TasasMercadoPort.class
+com\banco\cotizador\infraestructura\config\BeanConfiguration.class
+com\banco\cotizador\dominio\modelo\CotizacionHipotecaria.class
+com\banco\cotizador\aplicacion\CalcularCotizacionUseCase.class
+com\banco\cotizador\dominio\puertos\RepositorioCotizacionPort.class
+com\banco\cotizador\web\CotizacionController.class
+com\banco\cotizador\Application.class
+com\banco\cotizador\infraestructura\adapters\TasasMercadoAdapter.class
+com\banco\cotizador\web\GlobalExceptionHandler.class
+com\banco\cotizador\infraestructura\adapters\RepositorioCotizacionEnMemoria.class
+com\banco\cotizador\web\CotizacionController$CotizacionResponse.class

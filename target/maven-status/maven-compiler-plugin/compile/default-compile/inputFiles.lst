@@ -1,0 +1,10 @@
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\web\CotizacionController.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\Application.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\infraestructura\adapters\RepositorioCotizacionEnMemoria.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\dominio\puertos\RepositorioCotizacionPort.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\aplicacion\CalcularCotizacionUseCase.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\dominio\puertos\TasasMercadoPort.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\infraestructura\config\BeanConfiguration.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\web\GlobalExceptionHandler.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\dominio\modelo\CotizacionHipotecaria.java
+C:\Users\BRUNO\Desktop\Work3\Profesor\cotizador-hexagonal\src\main\java\com\banco\cotizador\infraestructura\adapters\TasasMercadoAdapter.java
